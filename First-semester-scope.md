@@ -1,17 +1,17 @@
 * Abstract prediction algorithm + exponential spoothing
 * Model auto-designer (abstract and concrete)
 * Configuration loader (xml-based configuration)
-	a) SAX parser based
-	b) DOM model based
-	c) JAXB based
+	+ SAX parser based
+	+ DOM model based
+	+ JAXB based
 * Data processor
-	a) Abstract parser and parser for wireshark files (package number analisys)
-	b) Data convertor
+	+ Abstract parser and parser for wireshark files (package number analisys)
+	+ Data convertor
 * Logging system
 * Results output 
-	a) Files
-	b) Console
+	+ Files
+	+ Console
 * Parallel calculations
-	a) Traditional approach
-	b) Based on java.util.concurent library
+	+ Traditional approach
+	+ Based on java.util.concurent library
 	
